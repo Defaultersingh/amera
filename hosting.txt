@@ -1,0 +1,12 @@
+  Domain: ameratajtrip.in |
+
+ Ip: 192.185.129.218 (n)
+
+ | HasCgi: y | 
+
+UserName: ameratajtrip 
+
+| PassWord: Nenc#ix*H$HR
+
+
+Date:   27 Aug 2018 launched

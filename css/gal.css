@@ -1,0 +1,40 @@
+.products{padding:4em 0;margin-top:30px;background-color:#cbb675;}
+.biseller-column{text-align:left;padding:1em 0em 1em 0em;}
+.port-head{text-align:left;padding:0em 0 0.5em 0;}
+.port-head h3{color:#323A45;text-transform:uppercase;font-size:2em;margin:0.5em 0 1em 0;font-family:'Open Sans', sans-serif;font-weight:900;}
+.tittle{color:#FFF;font-family:Verdana, Geneva, sans-serif;font-size:30px;letter-spacing:2px;}
+.port-head lable{color:#1FBBA6;}
+.biseller-column img{margin-bottom:1em;width:100%;}
+#flexiselDemo3{display:none;}
+.nbs-flexisel-container{position:relative;max-width:100%;margin-top:1em;}
+.nbs-flexisel-ul{position:relative;width:9999px;margin:0px;padding:0px;list-style-type:none;text-align:center;}
+.nbs-flexisel-inner{overflow:hidden;margin:0 auto;}
+.nbs-flexisel-item{float:left;margin:0px;padding:0px;cursor:pointer;position:relative;line-height:0px;}
+.nbs-flexisel-item > img{cursor:pointer;position:relative;margin-top:10px;margin-bottom:10px;max-width:250px;max-height:500px;}
+.grid-flex{margin:10px 0 20px 0;}
+.nbs-flexisel-item > img{cursor:pointer;positon:relative;}
+.biseller-info{margin:1em 0 0 0;}
+body, html{padding:0;margin:0;overflow-x: hidden;}
+a.lightbox img{width:100%;-webkit-transition:.5s ease-in-out;-moz-transition:.5s ease-in-out;-o-transition:.5s ease-in-out;transition:.5s ease-in-out;}
+.lightbox-target{position:fixed;top:-100%;width:100%;background:rgba(0,0,0,.7);width:100%;opacity:0;-webkit-transition:opacity .5s ease-in-out;-moz-transition:opacity .5s ease-in-out;-o-transition:opacity .5s ease-in-out;transition:opacity .5s ease-in-out;overflow:hidden;z-index:999;}
+.lightbox-target img{margin:auto;position:absolute;top:0;left:0;right:0;bottom:0;max-height:0%;max-width:0%;border:3px solid white;box-shadow:0px 0px 8px rgba(0,0,0,.3);box-sizing:border-box;-webkit-transition:.5s ease-in-out;-moz-transition:.5s ease-in-out;-o-transition:.5s ease-in-out;transition:.5s ease-in-out;}
+.lightbox-target img:hover{opacity:0.5;}
+a.lightbox-close{display:block;width:50px;height:50px;box-sizing:border-box;background:white;color:black;text-decoration:none;position:absolute;top:-80px;right:0;-webkit-transition:.5s ease-in-out;-moz-transition:.5s ease-in-out;-o-transition:.5s ease-in-out;transition:.5s ease-in-out;}
+a.lightbox-close:before{content:"";display:block;height:30px;width:1px;background:black;position:absolute;left:26px;top:10px;-webkit-transform:rotate(45deg);-moz-transform:rotate(45deg);-o-transform:rotate(45deg);transform:rotate(45deg);}
+a.lightbox-close:after{content:"";display:block;height:30px;width:1px;background:black;position:absolute;left:26px;top:10px;-webkit-transform:rotate(-45deg);-moz-transform:rotate(-45deg);-o-transform:rotate(-45deg);transform:rotate(-45deg);}
+.lightbox-target:target{opacity:1;top:0;bottom:0;left:0%;}
+.lightbox-target:target img{max-height:70%;max-width:20%;}
+.lightbox-target:target a.lightbox-close{top:0px;}
+a.lightbox img:hover{background:#21A957;}
+.nbs-flexisel-nav-left, .nbs-flexisel-nav-right{width:37px;height:70px;position:absolute;cursor:pointer;z-index:100;margin-top:-1em;}
+.nbs-flexisel-nav-left{right:-3%;background:url(../images/arrows.png) no-repeat -38px -0px;}
+.nbs-flexisel-nav-right{left:-3%;background:url(../images/arrows.png) no-repeat 1px -0px;}
+li.nbs-flexisel-item{width:370px;}
+#gallerywrapper{width:640px;height:450px;margin:0 auto;position:relative;font-family:verdana, arial, sans-serif;}
+#gallerywrapper #gallery{position:absolute;left:0;top:0;height:450px;width:640px;overflow:hidden;text-align:center;}
+#gallerywrapper #gallery div{width:640px;height:900px;padding-top:10px;position:relative;}
+#gallerywrapper #gallery div img{clear:both;display:block;margin:0 auto;border:0;}
+#gallerywrapper #gallery div h3{padding:10px 0 0 0;margin:0;font-size:18px;}
+#gallerywrapper #gallery div p{padding:5px 0;margin:0;font-size:12px;line-height:18px;}
+#gallery .previous{display:inline;float:left;margin-left:80px;text-decoration:none;}
+#gallery .next{display:inline;float:right;margin-right:80px;text-decoration:none;}

@@ -1,0 +1,16 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start PHP Dev Server",
+      "type": "shell",
+      "command": "php -S localhost:8000 -t \"${workspaceFolder}\"",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": [],
+      "isBackground": true
+    }
+  ]
+}

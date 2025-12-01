@@ -1,0 +1,50 @@
+
+.col-news-top .date-in {
+	overflow: hidden;
+	position: relative;
+	display: block;
+}
+.col-news-top .date-in .month-in {
+	position: absolute;
+	height: 100%;
+	width: 55%;
+	top: 0;
+	left: 0;
+	background: url(../images/background2.png) repeat;
+	text-align: center;
+	-webkit-transition: all 0.3s ease;
+	transition: all 0.3s ease;
+}
+.col-news-top .date-in:hover .month-in {
+	width: 100%;
+}
+.col-news-top .date-in .month-in label {
+	display: inline-block;
+	/*font-weight: 800;*/
+	text-transform: uppercase;
+	color: #ffffff;
+	top: 50%;
+	    margin-top: -29px;
+	position: absolute;
+	left: 0;
+	right: 0;
+}
+.col-news-top .date-in .month-in label .day {
+	  font-size: 20px;
+    /* line-height: 65px; */
+    font-family: cursive;
+    padding: 0px 10px;
+    margin-bottom: 14px;
+    /* font-weight: 800; */
+}
+.col-news-top .date-in .month-in label .month {
+font-size: 16px;    font-family: 'robotoregular';
+    font-weight: normal;
+    text-shadow: 2px 2px 3px black;
+    letter-spacing: 2px;
+    line-height: 24px;
+}
+.col-news-top .date-in .month-in label span {
+	display: block;
+}
+
